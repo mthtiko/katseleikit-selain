@@ -229,6 +229,14 @@
     .menu .tgrid { box-sizing:border-box; padding:0 calc(2.5vw + 13vh); max-width:none; column-gap:2.5vw; }
     .menu .tgrid .thumb { width:calc(min(var(--th), 13vw) * var(--gs,1)); height:calc(min(var(--th), 13vw) * var(--gs,1)); }
   }
+  /* Pystynäyttö (esim. tabletti): isommat kuvat kolmessa sarakkeessa, otsikko mahtuu kulmanappien väliin */
+  @media (max-aspect-ratio: 1/1) {
+    .menu .tgrid { padding:0 4vw; column-gap:calc(3vw + (1 - var(--area)) * 10vw); }
+    .menu .tgrid .thumb { width:calc(var(--th) * 1.3 * var(--gs,1)); height:calc(var(--th) * 1.3 * var(--gs,1)); }
+    .head h1 { font-size:min(7.5vh, 6.5vw); }
+  }
+  body.web { touch-action:pan-x pan-y; }
+  .webnote { z-index:20; }
   .tgrid { box-sizing:border-box; }
   .tgrid .thumb { width:calc(var(--th) * var(--gs,1)); height:calc(var(--th) * var(--gs,1)); }
   /* QA 20.12.: valintakortit eivät mene takaisin-napin alle, tulostaulukko ei mene nappirivin alle */

@@ -409,7 +409,7 @@ const Menu = {
 function fitGrid(g){
   if (!g || !g.isConnected) return;
   const tiles=[...g.children], n=tiles.length; if (!n) return;
-  const maxCols = n>8 ? 5 : 4;
+  const maxCols = innerHeight>innerWidth ? 3 : n>8 ? 5 : 4; // pystynäytöllä vähemmän sarakkeita, jotta kuvat pysyvät isoina
   const rows0 = Math.ceil(n/Math.min(n,maxCols));
   const bk=document.querySelector(".screen .topleft");
   const limit = innerHeight - innerHeight*0.02;
@@ -593,7 +593,9 @@ function drawMarker(){
 /* ---------------- Pääsilmukka ---------------- */
 let lastT=performance.now();
 function loop(now){
-  const real=(now-lastT)/1000, dt=Math.min(0.05,real); lastT=now; smoothPointer(dt); tickTimers(Math.min(0.25,real));
+  const real=(now-lastT)/1000, dt=Math.min(0.05,real); lastT=now;
+  if (Web.away){ requestAnimationFrame(loop); return; } // katse on poissa sivulta: kaikki odottaa
+  smoothPointer(dt); tickTimers(Math.min(0.25,real));
   if (current){ Dwell.update(dt); if (!paused){ current.update && current.update(dt); if (current.draw) current.draw(dt); Hint.update(dt); } }
   updateParts(dt);
   O.clearRect(0,0,W,H); drawParts(O); if (current) drawMarker();

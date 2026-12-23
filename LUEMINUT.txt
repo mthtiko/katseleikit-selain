@@ -13,6 +13,9 @@ SELAIMESSA
 - Aloita klikkaamalla hiirellä tai koskettamalla. Selain ei avaa ääniä eikä
   koko näyttöä pelkällä katseella. Sen jälkeen katse riittää.
 - Esc = takaisin, F = koko näyttö. Pitkään painettu Esc sulkee koko näytön.
+- Jos koko näyttö sulkeutuu, klikkaa ruutua tai paina F.
+- Kun osoitin poistuu sivulta, leikki odottaa. Kun välilehti vaihtuu, leikki
+  menee tauolle.
 - Sulje ohjelma -napin tilalla on Lopeta, joka palaa aloitussivulle. Sulje
   välilehti itse. Ctrl+Q ei toimi selaimessa.
 - Asetukset ja tulokset tallentuvat vain siihen selaimeen, jolla leikitään.

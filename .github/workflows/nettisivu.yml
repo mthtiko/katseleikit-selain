@@ -1,0 +1,40 @@
+# Julkaisee app-kansion nettisivuna (GitHub Pages) aina, kun main muuttuu.
+# Käyttöönotto: Settings → Pages → Source: GitHub Actions. Yksityisessä repossa työ ohitetaan.
+name: Nettisivu
+
+on:
+  push:
+    branches: [main]
+    paths: ["app/**", "LUEMINUT.txt", ".github/workflows/nettisivu.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  julkaise:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.julkaisu.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Kokoa sivu
+        run: |
+          mkdir _site
+          cp -r app/. _site/
+          { printf '\357\273\277'; cat LUEMINUT.txt; } > _site/LUEMINUT.txt   # BOM: ääkköset oikein selaimessa
+          rm _site/main.js _site/package.json
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: julkaisu
+        uses: actions/deploy-pages@v5

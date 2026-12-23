@@ -1,0 +1,7 @@
+node_modules/
+# Paketoitu Windows-ohjelma ja sen palat (liian isoja Gitiin)
+*.zip
+osat/
+siirto/
+dist/
+Katseleikit-win32-x64/

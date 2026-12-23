@@ -1,0 +1,151 @@
+KATSELEIKIT 2.0 – katseohjauksen harjoitusohjelma
+=================================================
+
+KÄYNNISTYS
+1. Pura zip-paketti esim. kansioon C:\Katseleikit (hiiren oikea nappi > Pura kaikki).
+2. Kaksoisklikkaa Katseleikit.exe. Ohjelma aukeaa koko näytölle.
+   - Jos Windows SmartScreen varoittaa: "Lisätietoja" > "Suorita silti".
+     (Ohjelmaa ei ole allekirjoitettu, siksi varoitus.)
+3. Pikakuvake: oikea nappi Katseleikit.exe > Lähetä > Työpöytä.
+
+SELAIMESSA
+- Sama ohjelma toimii myös nettisivuna. Suositus: Edge tai Chrome.
+- Aloita klikkaamalla hiirellä tai koskettamalla. Selain ei avaa ääniä eikä
+  koko näyttöä pelkällä katseella. Sen jälkeen katse riittää.
+- Esc = takaisin, F = koko näyttö. Pitkään painettu Esc sulkee koko näytön.
+- Sulje ohjelma -napin tilalla on Lopeta, joka palaa aloitussivulle. Sulje
+  välilehti itse. Ctrl+Q ei toimi selaimessa.
+- Asetukset ja tulokset tallentuvat vain siihen selaimeen, jolla leikitään.
+  Ne eivät siirry Windows-ohjelman ja selaimen välillä.
+
+TOBII DYNAVOX PCEYE 5
+- Laita Tobiin ohjelmistossa päälle tila, jossa katse liikuttaa hiiren osoitinta.
+- Ohjelmassa on oma viipymävalinta: kun katse pysyy kohteessa hetken, kohde
+  täyttyy ja se valitaan. Tobiin omaa klikkausta ei tarvita.
+- Ota Tobiin oma katseklikkaus pois päältä. Jos se on päällä, valintoja voi
+  tulla vahingossa ja kahteen kertaan.
+
+AVUSTAJAN NÄPPÄIMET
+- Esc             takaisin edelliseen näkymään
+- Välilyönti / P  tauko päälle ja pois
+- + ja −          viive pidemmäksi tai lyhyemmäksi, myös kesken leikin
+- Nuoli ylös/alas ääni kovemmalle tai hiljemmalle (alin = ääni pois)
+- A               avaa asetukset (päävalikossa)
+- F11             koko näyttö päälle / pois
+- Ctrl+Q, Alt+F4  sulje ohjelma heti
+
+AIKUISEN LUKITUS
+- Lukitus on aluksi päällä. Napit, joissa on pieni lukko, eivät avaudu
+  katseella: Asetukset ja Valintoja-nappi. Myöskään asetussivun säädöt eivät
+  muutu katseella; vain takaisin-nuoli toimii.
+- Klikkaa lukittua nappia hiirellä tai kosketa sitä. Paina sitten numerot
+  järjestyksessä 1, 2, 3 (myös näppäimistöltä). Paneeli sulkeutuu itsestään
+  15 sekunnissa.
+- Avaus on voimassa 60 sekuntia viimeisestä klikkauksesta lukittuun nappiin.
+  Asetuksissa ollessa numeroita ei kysytä uudelleen.
+- Lukituksen saa pois: Asetukset > Perusasetukset > Aikuisen lukitus.
+
+ASETUKSET (päävalikon oikean yläkulman ratas tai näppäin A)
+Perusasetukset
+- Viiveaika: 0,3–5 s, kuinka kauan katseen pitää pysyä kohteessa
+- Valinta-alueiden koko: pienempi = isommat välit kuvien välissä
+- Kohteiden koko: leikkien eläimet, kuplat ym.
+- Äänet: pois tai 1–5
+- Puhe: ohjeet ääneen
+- Aikuisen lukitus
+Lisäasetukset
+- Liikkeen nopeus, Katseen tasoitus (aluksi pois, koska Tobii tasoittaa itse),
+  Katseen merkki, Valinta-ajan tyyli (täyttö tai kaari), Täytön läpinäkyvyys,
+  Täytön väri, Valinta-ajan rengas, Ulkoasu (Tarrat, Kuvakirja, Pastelli)
+Tulokset ja testit
+- Tulokset, Katsetesti, Oletusasetukset (kysyy vahvistuksen)
+Muualla
+- Sulje ohjelma: asetusten oikeassa yläkulmassa, kysyy vahvistuksen.
+- Valintoja (2, 3, 4 tai 6 vaihtoehtoa): Valitse-tason oikeassa yläkulmassa.
+- Tauko: päävalikon kuu-nappi. Jatka katsomalla aurinkoa pitkään tai painamalla
+  välilyöntiä, P tai Esc.
+Hiiren klikkaus ja kosketus valitsevat kohteen heti.
+
+VIHJEET JA VAHINKOVALINNAT
+- Jos mitään ei tapahdu, leikki sanoo ohjeen uudelleen 10, 25 ja 45 sekunnin
+  kohdalla ja sitten 30 sekunnin välein. Osassa leikeistä oikea kohde myös
+  liikkuu tai ääntelee.
+- Jos uusi kortti ilmestyy suoraan katseen alle, se ei valikoidu heti. Viive
+  alkaa, kun katse käy muualla tai kun 2,5 sekuntia on kulunut.
+- Valikon kulmanapit toimivat vasta, kun katse on käynyt napin ulkopuolella.
+
+TULOKSET
+- Viikko: viimeisten 7 päivän leikit eniten pelatusta, minuutit ja kerrat, sekä
+  asiat, joita on valittu useimmin.
+- Kerrat: viimeisimmät leikkikerrat ja viimeisin katsetesti.
+  Valinnat = onnistuneet valinnat, Virheet = väärät vastaukset erikseen.
+  Muistipelissä eri paria ei lasketa virheeksi.
+- Tallenna CSV: kaikki tulokset taulukko-ohjelmaan. Tyhjennä kysyy vahvistuksen.
+- Tulokset pysyvät vain tällä koneella. Ne tallentuvat myös, kun ohjelma
+  suljetaan kesken leikin.
+
+PUHE
+- Ohjeet kuuluvat suomeksi, jos Windowsissa on suomenkielinen puheääni
+  (Asetukset > Aika ja kieli > Puhe > Lisää ääniä > Suomi). Käynnistä
+  Katseleikit asennuksen jälkeen uudelleen.
+- Jos ääni puuttuu, Perusasetusten Puhe-rivillä lukee
+  "Suomenkielistä puheääntä ei löytynyt".
+
+JOS JOKIN EI TOIMI
+Katse ei valitse mitään
+- Katso, liikkuuko osoitin katseen mukana. Jos ei, tarkista Tobiin kaapeli ja
+  ohjelma, istuma-asento ja etäisyys, ja kalibroi tarvittaessa uudelleen.
+- Jos ruudulla on nukkuva koira, ohjelma on tauolla: paina välilyöntiä.
+- Napissa on lukko: klikkaa hiirellä (ks. Aikuisen lukitus).
+- Lyhennä viivettä näppäimellä −, jos katse ei ehdi pysyä kohteessa.
+Katse katoaa tai osuu viereen
+- Jos osoitin ei liiku, Tobii ei ehkä näe silmiä. Laita tauko välilyönnillä,
+  korjaa asento ja jatka.
+- Katsetesti (Asetukset > Tulokset ja testit) näyttää, missä kohdissa katse osuu.
+Valintoja tulee vahingossa
+- Pidennä viivettä näppäimellä + ja pienennä valinta-alueita. Tarkista, että
+  Tobiin oma klikkaus on pois päältä.
+Ohjelma ei reagoi
+- Klikkaa kerran ruutua ja paina Esc. Jos se ei auta, sulje Ctrl+Q tai Alt+F4 ja
+  käynnistä uudelleen. Viimeisin leikkikerta säilyy, enintään viimeiset
+  30 sekuntia voivat puuttua.
+
+LEIKIT (38)
+1 Katso ja kokeile (syy ja seuraus), 9 leikkiä:
+  Tähtisade, Värisivellin, Herätä eläin, Ilmapallo, Seuraa perhosta,
+  Katsekaveri, Sadepilvi, Piano, Bändi
+2 Tutki ja löydä (ruudun tutkiminen), 6 leikkiä:
+  Taskulamppu, Raaputus, Ikkunat, Kukkaniitty, Tähtitaivas, Lehtikasa
+3 Osu kohteeseen (kohdistus), 12 leikkiä:
+  Kuplat, Kurkistaja, Hiiret, Yhdistä pisteet, Omenapuu, Tulikärpäset,
+  Pullot aidalla, Tikanheitto, Keilailu, Palikkatorni, Lumipallot, Purkkitorni
+4 Valitse (valinnat), 11 leikkiä:
+  Synttärikakku, Oma auto, Jäätelö, Pizza, Akvaario, Ilotulitus, Ruoki eläin,
+  Pue koira, Etsi oikea, Muistipeli, Kyllä vai ei
+
+ÄÄNET
+Eläinten äänet ovat aitoja äänityksiä. Äänettömät eläimet (karhu,
+pupu, kettu, leijona, panda, myyrä) ovat vain
+Raaputuksessa ja Bändissä. Äänityksiä on lyhennetty ja pehmennetty,
+ja osan korkeutta on laskettu. Tekijät ja käyttöluvat:
+- Ankka: "duck.ogg (Tux Paint Stamps)", Tux Paint (GPL-2)
+  https://tuxpaint.org
+- Hiiri: "Mouse squeaking", Google Sound Library (CC BY 4.0)
+  https://developers.google.com/assistant/tools/sound-library/animals
+- Kissa: "Cat meowing x5", peridactyloptrix (CC0)
+  https://freesound.org/people/peridactyloptrix/sounds/214759/
+- Koira: "Toupie1.mp3", Pierre Grandjean (CC0)
+  https://freesound.org/people/Pierre%20Grandjean/sounds/203128/
+- Lehmä: "Cow mooing in south of France (Limousin)", felix.blume (CC0)
+  https://freesound.org/people/felix.blume/sounds/163727/
+- Possu: "Pig_Grunts_Snorts_Breathing_Hackney_City_Farm.wav", tompallant (CC0)
+  https://freesound.org/people/tompallant/sounds/257858/
+- Pöllö: "Owl hooting", Google Sound Library (CC BY 4.0)
+  https://developers.google.com/assistant/tools/sound-library/animals
+- Sammakko: "tree frog.wav", reinsamba (CC-BY)
+  https://freesound.org/people/reinsamba/sounds/15689/
+Lisenssit: creativecommons.org/publicdomain/zero/1.0 (CC0),
+  /licenses/by/3.0 (CC-BY), /licenses/by/4.0 (CC BY 4.0),
+  gnu.org/licenses/old-licenses/gpl-2.0 (GPL-2)
+
+Fontti: Fredoka (SIL Open Font License, ks. resources\app\fonts).
